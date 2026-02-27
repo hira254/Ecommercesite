@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - EcommerceWebsite</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/EcommerceWebsite.styles.css" asp-append-version="true" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body class="bg-gray-100 font-sans">
+    <header>
+        <nav class="bg-white border-b border-gray-200 py-4">
+            <div class="container mx-auto px-4 flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="bg-blue-600 p-2 rounded-lg">
+                        <i class="bi bi-bag-fill text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-blue-600">Brand</span>
+                </div>
+                @* Explicitly define karein ke search hamesha Home ya Product ke Index par jaye *@
+                <form asp-controller="Home" asp-action="Product" method="get" class="hidden md:flex flex-grow max-w-2xl mx-10">
+
+                    <input type="text" name="searchString" placeholder="Search"
+                           class="w-full border-2 border-blue-600 rounded-l-lg px-4 py-2 focus:outline-none">
+
+                    <select name="category" class="border-y-2 border-blue-600 px-2 bg-white border-r-2">
+                        <option value="">All category</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Clothes">Clothes</option>
+                        <option value="Home">Home & Outdoor</option>
+                    </select>
+
+                    <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded-r-lg hover:bg-blue-700">
+                        Search
+                    </button>
+                </form>
+                <div class="flex items-center space-x-6 text-gray-500 text-sm text-center">
+                    <div><i class="bi bi-person block text-xl"></i>Profile</div>
+                    <div><i class="bi bi-chat-dots block text-xl"></i>Message</div>
+                    <div><i class="bi bi-heart block text-xl"></i>Orders</div>
+                    <div><i class="bi bi-cart block text-xl"></i>My cart</div>
+                </div>
+            </div>
+        </nav>
+        <div class="bg-white border-b border-gray-200 py-3">
+            <div class="container mx-auto px-4 flex items-center justify-between text-sm font-medium">
+                <div class="flex items-center space-x-6">
+                    <button class="flex items-center"><i class="bi bi-list mr-2"></i> All category</button>
+                    <a href="#">Hot offers</a>
+                    <a href="#">Gift boxes</a>
+                    <a href="#">Projects</a>
+                    <a href="#">Menu item</a>
+                    <a href="#">Help</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span>English, USD <i class="bi bi-chevron-down"></i></span>
+                    <span>Ship to <img src="https://flagcdn.com/w20/de.png" class="inline w-4 ml-1"> <i class="bi bi-chevron-down"></i></span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div >
+        <main role="main">
+            @RenderBody()
+        </main>
+    </div>
+
+
+    <footer class="bg-white border-t border-gray-200 pt-10 pb-6 mt-10">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-6 gap-8 mb-10">
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-2 text-blue-600 mb-4">
+                        <i class="bi bi-bag-fill text-2xl"></i>
+                        <span class="text-2xl font-bold">Brand</span>
+                    </div>
+                    <p class="text-gray-500 text-sm leading-relaxed">Best information about the company gies here but now lorem ipsum is</p>
+                    <div class="flex space-x-3 mt-4 text-gray-400 text-xl">
+                        <i class="bi bi-facebook cursor-pointer hover:text-blue-600"></i>
+                        <i class="bi bi-twitter cursor-pointer hover:text-blue-400"></i>
+                        <i class="bi bi-linkedin cursor-pointer hover:text-blue-700"></i>
+                        <i class="bi bi-instagram cursor-pointer hover:text-pink-600"></i>
+                    </div>
+                </div>
+                <div><h5 class="font-bold mb-4">About</h5><ul class="text-gray-500 text-sm space-y-2"><li>About Us</li><li>Find store</li><li>Categories</li><li>Blogs</li></ul></div>
+                <div><h5 class="font-bold mb-4">Partnership</h5><ul class="text-gray-500 text-sm space-y-2"><li>About Us</li><li>Find store</li><li>Categories</li><li>Blogs</li></ul></div>
+                <div><h5 class="font-bold mb-4">Information</h5><ul class="text-gray-500 text-sm space-y-2"><li>Help Center</li><li>Money Refund</li><li>Shipping</li><li>Contact us</li></ul></div>
+                <div>
+                    <h5 class="font-bold mb-4">Get app</h5>
+                    <div class="space-y-2">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" class="w-32 cursor-pointer">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" class="w-32 cursor-pointer">
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-100 pt-6 flex justify-between items-center text-sm text-gray-500">
+                <p>© 2023 Ecommerce.</p>
+                <div class="flex items-center space-x-2 cursor-pointer">
+                    <img src="https://flagcdn.com/w20/us.png" class="w-5">
+                    <span>English <i class="bi bi-chevron-up"></i></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @* <script src="~/js/site.js" asp-append-version="true"></script> *@
+    @await RenderSectionAsync("Scripts", required: false)
+    <script>
+                // Toggle between Grid and List view
+        const gridBtn = document.querySelector('.bi-grid-fill').parentElement;
+        const listBtn = document.querySelector('.bi-list').parentElement;
+        const productGrid = document.querySelector('.grid'); // Aapka grid container
+
+        listBtn.addEventListener('click', () => {
+            productGrid.classList.remove('grid-cols-1', 'sm:grid-cols-2', 'lg:grid-cols-3');
+            productGrid.classList.add('flex', 'flex-col');
+            // Styling adjust for list items if needed
+            listBtn.classList.add('bg-gray-100');
+            gridBtn.classList.remove('bg-gray-100');
+        });
+
+        gridBtn.addEventListener('click', () => {
+            productGrid.classList.add('grid-cols-1', 'sm:grid-cols-2', 'lg:grid-cols-3');
+            productGrid.classList.remove('flex', 'flex-col');
+            gridBtn.classList.add('bg-gray-100');
+            listBtn.classList.remove('bg-gray-100');
+        });
+                document.querySelectorAll('aside h4').forEach(header => {
+            header.addEventListener('click', () => {
+                const list = header.nextElementSibling;
+                const icon = header.querySelector('i');
+
+                list.classList.toggle('hidden');
+                icon.classList.toggle('bi-chevron-up');
+                icon.classList.toggle('bi-chevron-down');
+            });
+        });
+                // Simple filter logic for checkboxes
+        document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                const brandName = this.nextElementSibling.textContent.trim().toLowerCase();
+                const cards = document.querySelectorAll('.grid > div'); // Product cards
+
+                cards.forEach(card => {
+                    const productName = card.querySelector('p.text-gray-600').textContent.toLowerCase();
+                    if (this.checked) {
+                        // Agar product name mein brand hai toh show karein
+                        card.style.display = productName.includes(brandName) ? "" : "none";
+                    } else {
+                        card.style.display = ""; // Reset
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

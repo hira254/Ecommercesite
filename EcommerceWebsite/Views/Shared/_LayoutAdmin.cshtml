@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body class="bg-gray-100 font-sans flex">
+    <aside class="w-64 bg-white border-r border-gray-200 min-h-screen hidden lg:block sticky top-0">
+        <div class="p-6 flex items-center space-x-2">
+            <div class="bg-blue-600 p-2 rounded-lg">
+                <i class="bi bi-bag-fill text-white text-xl"></i>
+            </div>
+            <span class="text-2xl font-bold text-blue-600">Admin</span>
+        </div>
+
+        <nav class="mt-6 px-4 space-y-2">
+            <a asp-controller="Admin" asp-action="Dashboard"
+               class="flex items-center space-x-3 p-3 @(ViewContext.RouteData.Values["Action"]?.ToString() == "Dashboard" ? "bg-blue-50 text-blue-600 font-medium" : "text-gray-600 hover:bg-gray-50") rounded-lg">
+                <i class="bi bi-speedometer2"></i> <span>Dashboard</span>
+            </a>
+
+          
+
+            <div class="pt-10">
+                <p class="text-[10px] uppercase font-bold text-gray-400 px-3 mb-2 tracking-wider">System</p>
+                <a asp-controller="Admin" asp-action="Settings"
+                   class="flex items-center space-x-3 p-3 @(ViewContext.RouteData.Values["Action"]?.ToString() == "Settings" ? "bg-blue-50 text-blue-600 font-medium" : "text-gray-600 hover:bg-gray-50") rounded-lg">
+                    <i class="bi bi-gear"></i> <span>Settings</span>
+                </a>
+            </div>
+        </nav>
+    </aside>
+
+    <div class="flex-grow min-w-0">
+        @RenderBody()
+    </div>
+    <script>
+        // Simple JS to link Navbar Search to Admin Page
+        document.getElementById('navSearchBtn').addEventListener('click', function() {
+            let query = document.getElementById('navSearchInput').value;
+            window.location.href = '/Admin/Index?searchString=' + query;
+        });</script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+</body>
+</html>

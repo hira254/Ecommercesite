@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\views\\home\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\views\\home\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|c:\\users\\hp\\source\\repos\\ecommercewebsite\\ecommercewebsite\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9E1848-7387-4C09-89EA-7E2A8F427F1C}|EcommerceWebsite\\EcommerceWebsite.csproj|solutionrelative:ecommercewebsite\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EcommerceWebsite\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T15:28:36.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "EcommerceWebsite\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T15:18:19.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "EcommerceWebsite\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAAFMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T15:10:18.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EcommerceWebsite\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:36:14.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "EcommerceWebsite\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-21T14:45:46.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EcommerceWebsite\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T17:24:25.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Home\\Product.cshtml",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Views\\Home\\Product.cshtml",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Home\\Product.cshtml",
+              "RelativeToolTip": "EcommerceWebsite\\Views\\Home\\Product.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T17:07:24.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EcommerceWebsite\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T15:54:05.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "EcommerceWebsite\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-15T15:53:03.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Admin\\Create.cshtml",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Views\\Admin\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Views\\Admin\\Create.cshtml",
+              "RelativeToolTip": "EcommerceWebsite\\Views\\Admin\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T15:52:17.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Models\\Product.cs",
+              "RelativeToolTip": "EcommerceWebsite\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T15:43:56.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "EcommerceWebsite\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Hp\\source\\repos\\EcommerceWebsite\\EcommerceWebsite\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "EcommerceWebsite\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T17:39:01.671Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

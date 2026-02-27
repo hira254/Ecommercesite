@@ -1,0 +1,351 @@
+﻿
+@model List<EcommerceWebsite.Models.Product>
+
+<main class="container mx-auto px-4 mt-6">
+    <div class="bg-white border border-gray-200 rounded-lg p-4 flex flex-col md:flex-row gap-4 mb-8">
+        <aside class="w-full md:w-64">
+            <nav aria-label="Category navigation">
+                <ul class="text-gray-600 space-y-1">
+
+                    <li>
+                        <a class="block bg-blue-100 text-blue-700 p-2 rounded font-medium" asp-action="Product" asp-controller="Home">
+                            Automobiles
+                        </a>
+                    </li>
+
+                    <li>
+                        <a  class="block p-2 hover:bg-gray-100 rounded transition-colors" asp-action="Product" asp-controller="Home">
+                            Clothes and wear
+                        </a>
+                    </li>
+                    <li>
+                        <a class="block p-2 hover:bg-gray-100 rounded transition-colors" asp-action="Product" asp-controller="Home">
+                            Home interiors
+                        </a>
+                    </li>
+                    <li>
+                        <a class="block p-2 hover:bg-gray-100 rounded transition-colors" asp-action="Product" asp-controller="Home">
+                            Computer and tech
+                        </a>
+                    </li>
+                    <li>
+                        <a  class="block p-2 hover:bg-gray-100 rounded transition-colors" asp-action="Product" asp-controller="Home">
+                            Tools, equipments
+                        </a>
+                    </li>
+                    <li>
+                        <a  class="block p-2 hover:bg-gray-100 rounded transition-colors" asp-action="Product" asp-controller="Home">
+                            Sports and outdoor
+                        </a>
+                    </li>
+                    <li>
+                        <a  class="block p-2 hover:bg-gray-100 rounded transition-colors" asp-action="Product" asp-controller="Home">
+                            Animal and pets
+                        </a>
+                    </li>
+                    <li>
+                        <a  class="block p-2 hover:bg-gray-100 rounded transition-colors" asp-action="Product" asp-controller="Home" >
+                            Machinery tools
+                        </a>
+                    </li>
+
+                    <li>
+                        <a  class="block p-2 hover:bg-gray-100 rounded transition-colors border-t mt-1" asp-action="Product" asp-controller="Home">
+                            More category
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+        </aside>
+        <div class="flex-grow relative bg-blue-50 rounded-lg p-10 flex items-center min-h-[350px]">
+            <div>
+                <h3 class="text-xl">Latest trending</h3>
+                <h2 class="text-4xl font-bold mt-2">Electronic items</h2>
+                <button class="mt-6 bg-white text-gray-800 px-6 py-2 rounded-lg font-semibold shadow hover:bg-gray-50">Learn more</button>
+            </div>
+            <img src="https://filesblog.technavio.org/wp-content/uploads/2018/02/Global-Smart-Appliances-Market_B.jpg" alt="Electronics" class="absolute right-10 bottom-10 w-64 hidden lg:block">
+        </div>
+        @using Microsoft.AspNetCore.Identity
+        @inject SignInManager<IdentityUser> SignInManager
+
+        <div class="w-full md:w-60 space-y-3">
+            <div class="bg-blue-100 p-4 rounded-lg">
+                <div class="flex items-center space-x-3 mb-3">
+                    <div class="bg-gray-300 h-10 w-10 rounded-full flex items-center justify-center">
+                        <i class="bi bi-person text-xl"></i>
+                    </div>
+
+                    @if (SignInManager.IsSignedIn(User))
+                    {
+                       
+                        <p class="text-sm leading-tight">
+                            Hi, <span class="font-bold">@User.Identity.Name</span> <br>
+                            <span class="text-xs text-gray-500">Welcome back!</span>
+                        </p>
+                    }
+                    else
+                    {
+                       
+                        <p class="text-sm leading-tight">Hi, user <br> let's get started</p>
+                    }
+                </div>
+
+                @if (SignInManager.IsSignedIn(User))
+                {
+                   
+                    <a asp-controller="Account" asp-action="Profile"
+                       class="inline-block w-full text-center bg-blue-600 text-white py-2 rounded-lg mb-2 text-sm no-underline shadow-sm">
+                        My Profile
+                    </a>
+
+                    <form asp-controller="Account" asp-action="Logout" method="post">
+                        <button type="submit"
+                                class="w-full text-center bg-white text-red-600 py-2 rounded-lg border border-red-200 text-sm hover:bg-red-50 transition">
+                            Logout
+                        </button>
+                    </form>
+                }
+                else
+                {
+                  
+                    <a asp-controller="Account" asp-action="Register"
+                       class="inline-block w-full text-center bg-blue-600 text-white py-2 rounded-lg mb-2 text-sm no-underline shadow-sm hover:bg-blue-700">
+                        Join now
+                    </a>
+
+                    <a asp-controller="Account" asp-action="Login"
+                       class="inline-block w-full text-center bg-white text-blue-600 py-2 rounded-lg border border-gray-200 text-sm no-underline hover:bg-gray-50">
+                        Log in
+                    </a>
+                }
+            </div>
+
+         
+            <div class="bg-orange-500 text-white p-4 rounded-lg text-sm shadow-sm">
+                Get US $10 off with a new supplier
+            </div>
+            <div class="bg-teal-400 text-white p-4 rounded-lg text-sm shadow-sm">
+                Send quotes with supplier preferences
+            </div>
+        </div>
+    </div>
+
+    <section class="mb-8 bg-white border border-gray-200 rounded-lg flex flex-col md:flex-row overflow-hidden">
+        <div class="p-6 border-r border-gray-200 min-w-[250px]">
+            <h3 class="font-bold text-lg">Deals and offers</h3>
+            <p class="text-gray-500 text-sm mb-4">Hygiene equipments</p>
+            <div class="flex space-x-2">
+                <div class="bg-gray-800 text-white p-2 rounded text-center w-12"><span class="block font-bold">04</span><span class="text-[10px]">Days</span></div>
+                <div class="bg-gray-800 text-white p-2 rounded text-center w-12"><span class="block font-bold">13</span><span class="text-[10px]">Hour</span></div>
+                <div class="bg-gray-800 text-white p-2 rounded text-center w-12"><span class="block font-bold">34</span><span class="text-[10px]">Min</span></div>
+                <div class="bg-gray-800 text-white p-2 rounded text-center w-12"><span class="block font-bold">56</span><span class="text-[10px]">Sec</span></div>
+            </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-5 flex-grow">
+            <div class="p-6 border-r border-gray-100 text-center hover:bg-gray-50 transition">
+                <img src="https://th.bing.com/th/id/OIP.ZnBmxlAbwGWro2CFbyrs8AHaEK?w=280&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" class="mx-auto mb-2"><p class="text-sm">Smart watches</p>
+                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-bold">-25%</span>
+            </div>
+            <div class="p-6 border-r border-gray-100 text-center hover:bg-gray-50 transition">
+                <img src="https://th.bing.com/th/id/OIP.66eoGNK-NxBqmbMWOrF3BgHaEK?w=333&h=187&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" class="mx-auto mb-2"><p class="text-sm">Laptops</p>
+                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-bold">-15%</span>
+            </div>
+            <div class="p-6 border-r border-gray-100 text-center hover:bg-gray-50 transition">
+                <img src="https://th.bing.com/th/id/OIP.FC-C_sV0GsmkujivM3TT8wHaEK?w=278&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" class="mx-auto mb-2"><p class="text-sm">GoPro cameras</p>
+                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-bold">-40%</span>
+            </div>
+            <div class="p-6 border-r border-gray-100 text-center hover:bg-gray-50 transition">
+                <img src="https://th.bing.com/th/id/OIP.X1hWUgCt1_-02oguaDoRGQHaHa?w=196&h=196&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" class="mx-auto mb-2"><p class="text-sm">Headphones</p>
+                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-bold">-25%</span>
+            </div>
+            <div class="p-6 text-center hover:bg-gray-50 transition">
+                <img src="https://th.bing.com/th/id/OIP.a31sGZ99iG6Tq7a3ThOhXQHaHa?w=162&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" class="mx-auto mb-2"><p class="text-sm">Canon cameras</p>
+                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-bold">-25%</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-8 flex flex-col md:flex-row bg-white border border-gray-200 rounded-lg overflow-hidden">
+        <div class="md:w-1/4 p-6 bg-cover bg-center relative min-h-[250px]" style="background-image: url('data:image/webp;base64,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');">
+            <div class="relative z-10">
+                <h3 class="text-xl font-bold w-32">Home and outdoor</h3>
+                <button class="mt-4 bg-white px-4 py-2 rounded-lg font-medium shadow-sm">Source now</button>
+            </div>
+        </div>
+        <div class="md:w-3/4 grid grid-cols-2 md:grid-cols-4">
+            @foreach (var item in Model.Where(p => p.Category == "Home & Outdoor").Take(8))
+            {
+                <div class="p-4 border-l border-b border-gray-100 flex justify-between">
+                    <div>
+                        <p class="text-sm font-medium">@item.Name</p>
+                        <p class="text-xs text-gray-400">USD @item.Price</p>
+                    </div>
+
+                    <img src="~/images/@item.ImageUrl" class="w-14 h-14 object-contain" />
+                </div>
+            }
+        </div>
+
+    </section>
+    <section class="mb-8 flex flex-col md:flex-row bg-white border border-gray-200 rounded-lg overflow-hidden">
+        <div class="md:w-1/4 p-6 bg-cover bg-center relative min-h-[250px]" style="background-image: url('https://www.androidauthority.com/wp-content/uploads/2016/03/phone-storage-1000w-640h.jpg');">
+            <div class="relative z-10">
+                <h3 class="text-xl font-bold w-32">Consumer Electronics</h3>
+
+                <button class="mt-4 bg-white px-4 py-2 rounded-lg font-medium shadow-sm">Source now</button>
+            </div>
+        </div>
+        <div class="md:w-3/4 grid grid-cols-2 md:grid-cols-4">
+            @foreach (var item in Model.Where(p => p.Category == "Consumer Electronics").Take(8))
+            {
+                <div class="p-4 border-l border-b border-gray-100 flex justify-between">
+                    <div>
+                        <p class="text-sm font-medium">@item.Name</p>
+                        <p class="text-xs text-gray-400">USD @item.Price</p>
+                    </div>
+
+                    <img src="~/images/@item.ImageUrl" class="w-14 h-14 object-contain" />
+                </div>
+            }
+        </div>
+
+    </section>
+    <section class="mb-8 relative rounded-lg overflow-hidden h-96 flex items-center px-10 bg-blue-600">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000" class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-30">
+        <div class="relative z-10 w-full md:w-1/2 text-white">
+            <h2 class="text-3xl font-bold mb-4">An easy way to send requests to all suppliers</h2>
+            <p class="hidden md:block">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+        <div class="hidden md:block absolute right-10 bg-white p-6 rounded-lg shadow-xl w-96">
+            <h4 class="font-bold mb-4">Send quote to suppliers</h4>
+            <div class="space-y-3">
+                <input type="text" placeholder="What item do you need?" class="w-full border border-gray-300 rounded px-3 py-2">
+                <textarea placeholder="Type more details" class="w-full border border-gray-300 rounded px-3 py-2 h-20"></textarea>
+                <div class="flex gap-2">
+                    <input type="number" placeholder="Quantity" class="w-1/2 border border-gray-300 rounded px-3 py-2">
+                    <select class="w-1/2 border border-gray-300 rounded px-3 py-2"><option>Pcs</option></select>
+                </div>
+                <button class="w-full bg-blue-600 text-white py-2 rounded font-medium">Send inquiry</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h3 class="text-2xl font-bold mb-6">Recommended items</h3>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+        
+            @foreach (var item in Model.Take(10))
+            {
+                <div class="bg-white border border-gray-200 p-4 rounded-lg hover:shadow-md transition">
+                    <img src="~/images/@(string.IsNullOrEmpty(item.ImageUrl) ? "placeholder.png" : item.ImageUrl)"
+                         class="mx-auto mb-4 h-40 object-contain"
+                         alt="@item.Name">
+
+                    <p class="font-bold text-lg">$@item.Price</p>
+                    <p class="text-gray-500 text-sm">@item.Name</p>
+
+                    <a asp-controller="Home" asp-action="Details" asp-route-id="@item.Id"
+                       class="text-blue-600 text-xs mt-2 block hover:underline">
+                        View Details
+                    </a>
+                </div>
+            }
+
+    
+            @if (Model.Count() < 10)
+            {
+               
+                <div class="bg-white border border-gray-200 p-4 rounded-lg hover:shadow-md">
+                    <img src="https://via.placeholder.com/150" class="mx-auto mb-4 h-40 object-contain">
+                    <p class="font-bold text-lg">$10.30</p>
+                    <p class="text-gray-500 text-sm">Jeans shorts for men blue color</p>
+                </div>
+               
+            }
+        </div>
+    </section>
+    <section class="mt-12">
+        <h3 class="text-2xl font-bold mb-6">Our extra services</h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+
+            <!-- Service 1 -->
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden relative">
+                <div class="h-32 bg-gray-800">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.8O9W1vjoRK4238q_UbWUZgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="opacity-60 object-cover w-full h-full">
+                </div>
+                <div class="p-6 relative">
+                    <div class="absolute -top-6 right-6 bg-blue-100 p-3 rounded-full border-4 border-white shadow-md">
+                        <i class="bi bi-search"></i>
+                    </div>
+                    <p class="font-medium pr-10">Source from Industry Hubs</p>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden relative">
+                <div class="h-32 bg-gray-800">
+                    <img src="https://th.bing.com/th/id/OIP.o5tYnb9rRgoR36xKk2sZMAHaEo?w=340&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" class="opacity-60 object-cover w-full h-full">
+                </div>
+                <div class="p-6 relative">
+                    <div class="absolute -top-6 right-6 bg-green-100 p-3 rounded-full border-4 border-white shadow-md">
+                        <i class="bi bi-sliders"></i>
+                    </div>
+                    <p class="font-medium pr-10">Customize Your Products</p>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden relative">
+                <div class="h-32 bg-gray-800">
+                    <img src="https://th.bing.com/th/id/OIP.wFq2zYJWYAqC9HUhnp17rgHaEo?w=295&h=184&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" class="opacity-60 object-cover w-full h-full">
+                </div>
+                <div class="p-6 relative">
+                    <div class="absolute -top-6 right-6 bg-orange-100 p-3 rounded-full border-4 border-white shadow-md">
+                        <i class="bi bi-truck"></i>
+                    </div>
+                    <p class="font-medium pr-10">Fast & Reliable Shipping</p>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden relative">
+                <div class="h-32 bg-gray-800">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.bM5J1MhIifu1xl4e9S7BbQHaE7?pid=ImgDet&w=178&h=118&c=7&dpr=1.5&o=7&rm=3" class="opacity-60 object-cover w-full h-full">
+                </div>
+                <div class="p-6 relative">
+                    <div class="absolute -top-6 right-6 bg-purple-100 p-3 rounded-full border-4 border-white shadow-md">
+                        <i class="bi bi-person-check"></i>
+                    </div>
+                    <p class="font-medium pr-10">Product Mentorship & Guidance</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    </<br /></br>
+    <section class="mb-12">
+        <h3 class="text-2xl font-bold mb-6">Suppliers by region</h3>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-y-4">
+            <div class="flex items-center space-x-3"><img src="https://flagcdn.com/w20/ae.png" class="w-6 h-4"><div><p class="text-sm font-medium">Arabic Emirates</p><p class="text-xs text-gray-400">shopname.ae</p></div></div>
+            <div class="flex items-center space-x-3"><img src="https://flagcdn.com/w20/au.png" class="w-6 h-4"><div><p class="text-sm font-medium">Australia</p><p class="text-xs text-gray-400">shopname.au</p></div></div>
+            <div class="flex items-center space-x-3"><img src="https://flagcdn.com/w20/us.png" class="w-6 h-4"><div><p class="text-sm font-medium">United States</p><p class="text-xs text-gray-400">shopname.us</p></div></div>
+            <div class="flex items-center space-x-3"><img src="https://flagcdn.com/w20/ru.png" class="w-6 h-4"><div><p class="text-sm font-medium">Russia</p><p class="text-xs text-gray-400">shopname.ru</p></div></div>
+            <div class="flex items-center space-x-3"><img src="https://flagcdn.com/w20/it.png" class="w-6 h-4"><div><p class="text-sm font-medium">Italy</p><p class="text-xs text-gray-400">shopname.it</p></div></div>
+        </div>
+    </section>
+
+    <section class="py-12 text-center bg-gray-200 -mx-4">
+        <h4 class="text-xl font-bold">Subscribe on our newsletter</h4>
+        <p class="text-gray-600 mb-4 text-sm">Get daily news on upcoming offers from many suppliers all over the world</p>
+        <div class="flex justify-center max-w-md mx-auto gap-2">
+            <div class="relative flex-grow">
+                <i class="bi bi-envelope absolute left-3 top-2.5 text-gray-400"></i>
+                <input type="email" placeholder="Email" class="w-full pl-10 pr-4 py-2 border rounded-lg focus:outline-none">
+            </div>
+            <button class="bg-blue-600 text-white px-6 py-2 rounded-lg font-medium">Subscribe</button>
+        </div>
+    </section>
+</main>

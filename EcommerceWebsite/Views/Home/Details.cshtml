@@ -1,0 +1,198 @@
+﻿@model EcommerceWebsite.Models.Product
+@using Microsoft.AspNetCore.Identity
+@inject SignInManager<IdentityUser> SignInManager
+@inject UserManager<IdentityUser> UserManager
+
+<main class="container mx-auto px-4 mt-4">
+    <nav class="flex text-gray-500 text-sm mb-4 space-x-2">
+        <span>Home</span> <i class="bi bi-chevron-right text-[10px] mt-1"></i>
+        <span>Clothings</span> <i class="bi bi-chevron-right text-[10px] mt-1"></i>
+        <span>Men's wear</span> <i class="bi bi-chevron-right text-[10px] mt-1"></i>
+        <span class="font-medium text-gray-800">Summer clothing</span>
+    </nav>
+
+    <section class="bg-white border border-gray-200 rounded-lg p-6 flex flex-col md:flex-row gap-8 mb-6">
+        <div class="md:w-1/3">
+            <img src="~/images/@Model.ImageUrl"
+                 alt="@Model.Name"
+                 class="h-64 object-contain">
+            <div class="flex gap-2">
+                <img src="https://via.placeholder.com/60" class="w-14 h-14 border border-blue-600 rounded p-1">
+                @* <img src="https://via.placeholder.com/60" class="w-14 h-14 border border-gray-200 rounded p-1 opacity-60">
+                <img src="https://via.placeholder.com/60" class="w-14 h-14 border border-gray-200 rounded p-1 opacity-60">
+                <img src="https://via.placeholder.com/60" class="w-14 h-14 border border-gray-200 rounded p-1 opacity-60">
+                <img src="https://via.placeholder.com/60" class="w-14 h-14 border border-gray-200 rounded p-1 opacity-60"> *@
+            </div>
+        </div>
+
+        <div class="md:w-1/2">
+            <span class="text-green-600 text-sm font-medium"><i class="bi bi-check"></i> @(Model.Stock > 0 ? "In Stock" : "Out of Stock")</span>
+            <h1 class="text-xl font-bold text-gray-800 mt-1">  @Model.Name</h1>
+            <div class="flex items-center text-sm mt-2 space-x-4">
+                <div class="flex text-orange-400"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="ml-2 text-gray-400">9.3</span></div>
+                <span class="text-gray-400"><i class="bi bi-chat-dots"></i> 32 reviews</span>
+                <span class="text-gray-400"><i class="bi bi-basket"></i> 154 sold</span>
+            </div>
+
+            <div class="flex bg-red-50 p-4 mt-4 rounded gap-8">
+                <div class="border-r border-red-200 pr-8">
+                    <p class="text-red-600 font-bold text-lg">  $@Model.Price</p>
+                    <p class="text-xs text-gray-500">50-100 pcs</p>
+                </div>
+                <div class="border-r border-red-200 pr-8">
+                    <p class="text-gray-800 font-bold text-lg">$90.00</p>
+                    <p class="text-xs text-gray-500">100-700 pcs</p>
+                </div>
+                <div>
+                    <p class="text-gray-800 font-bold text-lg">$78.00</p>
+                    <p class="text-xs text-gray-500">700+ pcs</p>
+                </div>
+            </div>
+
+            <div class="mt-4 space-y-3 text-sm border-b border-gray-100 pb-6">
+                <div class="flex"><span class="w-24 text-gray-400">Price:</span> <span class="text-gray-600">Negotiable</span></div>
+                <div class="flex border-t border-gray-100 pt-3"><span class="w-24 text-gray-400">Type:</span> <span class="text-gray-600">Classic shoes</span></div>
+                <div class="flex"><span class="w-24 text-gray-400">Material:</span> <span class="text-gray-600">Plastic material</span></div>
+                <div class="flex"><span class="w-24 text-gray-400">Design:</span> <span class="text-gray-600">Modern nice</span></div>
+            </div>
+
+            <div class="mt-4 space-y-2 text-sm text-gray-600">
+                <p><span class="text-gray-400 w-24 inline-block">Customization:</span> Customized logo and design packages</p>
+                <p><span class="text-gray-400 w-24 inline-block">Protection:</span> Refund Policy</p>
+                <p><span class="text-gray-400 w-24 inline-block">Warranty:</span> 2 years full warranty</p>
+            </div>
+        </div>
+
+      
+
+        <div class="md:w-1/5">
+            <div class="border border-gray-200 rounded-lg p-4 shadow-sm bg-white">
+                <div class="flex items-center space-x-3 mb-4">
+                    @if (SignInManager.IsSignedIn(User))
+                    {
+                        
+                        <div class="bg-blue-100 text-blue-600 p-2 rounded text-xl font-bold uppercase">
+                            @User.Identity.Name.Substring(0, 1)
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium">Current User</p>
+                            <p class="text-xs text-gray-400">@User.Identity.Name</p>
+                        </div>
+                    }
+                    else
+                    {
+                      
+                        <div class="bg-gray-100 text-gray-400 p-2 rounded text-xl font-bold">G</div>
+                        <div>
+                            <p class="text-sm font-medium">Guest User</p>
+                            <a asp-controller="Account" asp-action="Login" class="text-xs text-blue-600">Login to Inquiry</a>
+                        </div>
+                    }
+                </div>
+
+                <hr class="mb-4">
+
+                @* Baki cheezein static hi rahengi jaisa aapne kaha *@
+                <ul class="text-xs text-gray-500 space-y-3 mb-4">
+                    <li class="flex items-center"><i class="bi bi-geo-alt mr-2"></i> Germany, Berlin</li>
+                    <li class="flex items-center"><i class="bi bi-patch-check mr-2"></i> Verified Account</li>
+                    <li class="flex items-center"><i class="bi bi-globe mr-2"></i> Worldwide shipping</li>
+                </ul>
+
+                <button class="w-full bg-blue-600 text-white py-2 rounded-lg text-sm mb-2 hover:bg-blue-700 transition">
+                    Send inquiry
+                </button>
+                <a asp-controller="Account" asp-action="Profile"
+                   class="inline-block w-full text-center border border-gray-200 text-blue-600 py-2 rounded-lg text-sm hover:bg-gray-50 transition no-underline">
+                    My Profile
+                </a>
+            </div>
+            <button class="w-full mt-4 text-center text-blue-600 text-sm font-medium hover:text-blue-800">
+                <i class="bi bi-heart"></i> Save for later
+            </button>
+        </div>
+    </section>
+
+    <div class="flex flex-col md:flex-row gap-6">
+        <div class="md:w-3/4 bg-white border border-gray-200 rounded-lg">
+            <div class="flex border-b border-gray-200 text-sm font-medium">
+                <button class="px-6 py-4 text-blue-600 border-b-2 border-blue-600">Description</button>
+                <button class="px-6 py-4 text-gray-400">Reviews</button>
+                <button class="px-6 py-4 text-gray-400">Shipping</button>
+                <button class="px-6 py-4 text-gray-400">About seller</button>
+            </div>
+            <div class="p-6 text-gray-600 text-sm leading-relaxed">
+                <p class="mb-6">   @Model.Description</p>
+
+                <table class="w-full border-collapse border border-gray-100 mb-6">
+                    <tr class="bg-gray-50"><td class="border border-gray-200 p-2 w-1/3 text-gray-400">Model</td><td class="border border-gray-200 p-2">#8786867</td></tr>
+                    <tr><td class="border border-gray-200 p-2 text-gray-400">Style</td><td class="border border-gray-200 p-2">Classic style</td></tr>
+                    <tr class="bg-gray-50"><td class="border border-gray-200 p-2 text-gray-400">Certificate</td><td class="border border-gray-200 p-2">ISO-898921212</td></tr>
+                    <tr><td class="border border-gray-200 p-2 text-gray-400">Size</td><td class="border border-gray-200 p-2">34mm x 450mm x 19mm</td></tr>
+                    <tr class="bg-gray-50"><td class="border border-gray-200 p-2 text-gray-400">Memory</td><td class="border border-gray-200 p-2">36GB RAM</td></tr>
+                </table>
+
+                <ul class="space-y-2">
+                    <li><i class="bi bi-check"></i> Some great feature name here</li>
+                    <li><i class="bi bi-check"></i> Lorem ipsum dolor sit amet, consectetur</li>
+                    <li><i class="bi bi-check"></i> Duis aute irure dolor in reprehenderit</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="md:w-1/4">
+            <div class="bg-white border border-gray-200 rounded-lg p-4">
+                <h4 class="font-bold mb-4">You may like</h4>
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <img src="https://via.placeholder.com/50" class="w-12 h-12 border border-gray-100 rounded">
+                        <div><p class="text-xs font-medium">Men Blazers Sets Elegant Formal</p><p class="text-xs text-gray-400">$7.00 - $99.50</p></div>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <img src="https://via.placeholder.com/50" class="w-12 h-12 border border-gray-100 rounded">
+                        <div><p class="text-xs font-medium">Apple Watch Series Space Gray</p><p class="text-xs text-gray-400">$7.00 - $99.50</p></div>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <img src="https://via.placeholder.com/50" class="w-12 h-12 border border-gray-100 rounded">
+                        <div><p class="text-xs font-medium">New Summer Men's castrol T-Shirts</p><p class="text-xs text-gray-400">$7.00 - $99.50</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="mt-8 bg-white border border-gray-200 rounded-lg p-6">
+        <h3 class="font-bold text-lg mb-4">Related products</h3>
+        <div class="grid grid-cols-2 md:grid-cols-6 gap-4">
+            @if (ViewBag.RelatedProducts != null)
+            {
+                @foreach (var item in (List<Product>)ViewBag.RelatedProducts)
+                {
+                    <div class="text-center group">
+                        <a asp-controller="Home" asp-action="Details" asp-route-id="@item.Id" class="no-underline">
+                            <div class="border border-gray-100 rounded p-2 mb-2 hover:shadow-md transition">
+                                <img src="~/images/@item.ImageUrl"
+                                     class="mx-auto h-32 object-contain"
+                                     alt="@item.Name">
+                            </div>
+                            <p class="text-sm font-medium text-gray-800 truncate">@item.Name</p>
+                            <p class="text-xs text-gray-400">$@item.Price</p>
+                        </a>
+                    </div>
+                }
+            }
+            else
+            {
+                <p class="text-gray-400 text-sm">No related products found.</p>
+            }
+        </div>
+    </section>
+
+    <section class="mt-8 bg-blue-600 rounded-lg p-6 flex justify-between items-center text-white">
+        <div>
+            <h2 class="text-xl font-bold">Super discount on more than 100 USD</h2>
+            <p class="text-sm opacity-80">Have you ever finally just write dummy info</p>
+        </div>
+        <button class="bg-orange-500 px-6 py-2 rounded-lg font-bold shadow-lg">Shop now</button>
+    </section>
+</main>

@@ -1,0 +1,68 @@
+﻿@using Microsoft.AspNetCore.Identity
+@model IdentityUser
+
+<div class="bg-gray-50 min-h-screen p-4 md:p-8">
+    <div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-6">
+
+        <aside class="w-full md:w-1/4 space-y-2">
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <a href="#" class="block px-4 py-3 bg-blue-50 text-blue-600 font-bold border-l-4 border-blue-600 text-sm">Account Overview</a>
+                <a href="#" class="block px-4 py-3 text-gray-600 hover:bg-gray-50 text-sm transition">My Orders</a>
+                <a href="#" class="block px-4 py-3 text-gray-600 hover:bg-gray-50 text-sm transition">Wishlist</a>
+                <form asp-action="Logout" method="post">
+                    <button type="submit" class="w-full text-left px-4 py-3 text-red-600 hover:bg-red-50 text-sm transition font-medium">Log out</button>
+                </form>
+            </div>
+        </aside>
+
+        <main class="flex-grow space-y-6">
+            <div class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
+                <div class="flex items-center space-x-4 mb-6">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center text-white text-2xl font-bold uppercase">
+                        @Model.Email.Substring(0, 1)
+                    </div>
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-800">@Model.UserName</h2>
+                        <p class="text-sm text-gray-500">Member since @DateTime.Now.ToString("MMMM yyyy")</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 border-t border-gray-100">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-1">Email Address</label>
+                        <p class="text-gray-800 font-medium">@Model.Email</p>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-1">Phone Number</label>
+                        <p class="text-gray-800 font-medium">@(Model.PhoneNumber ?? "Not provided")</p>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-1">Account Status</label>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                            Verified User
+                        </span>
+                    </div>
+                </div>
+
+                <div class="mt-8 flex space-x-3">
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded-lg text-sm font-bold hover:bg-blue-700 transition shadow-md">
+                        Edit Profile
+                    </button>
+                    <button class="border border-gray-200 text-gray-600 px-6 py-2 rounded-lg text-sm font-bold hover:bg-gray-50 transition">
+                        Change Password
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
+                <h3 class="font-bold text-gray-800 mb-4">Recent Orders</h3>
+                <div class="text-center py-8">
+                    <i class="bi bi-bag-x text-4xl text-gray-200 mb-2"></i>
+                    <p class="text-gray-500 text-sm">You haven't placed any orders yet.</p>
+                    <a asp-controller="Home" asp-action="Index" class="text-blue-600 text-sm font-bold hover:underline mt-2 inline-block">Start Shopping</a>
+                </div>
+            </div>
+        </main>
+
+    </div>
+</div>

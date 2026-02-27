@@ -1,0 +1,70 @@
+﻿@model RegisterViewModel
+@{
+    Layout = "_LayoutAuth"; // Aapki nayi layout file ka naam
+    ViewData["Title"] = "Register";
+}
+
+
+   
+
+    <div class="container mx-auto px-4">
+        <div class="max-w-md mx-auto bg-white border border-gray-200 rounded-lg shadow-sm p-8">
+            <h1 class="text-2xl font-bold text-gray-800 mb-6 text-center">Create Account</h1>
+
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="mb-4 p-3 bg-red-50 border-l-4 border-red-500 rounded text-sm text-red-700">
+                    <p class="font-bold mb-1">Please correct the following:</p>
+                    @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                    {
+                        <p>• @error.ErrorMessage</p>
+                    }
+                </div>
+            }
+
+            <form asp-action="Register" method="post" class="space-y-4">
+                <div>
+                    <label asp-for="Email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                    <input asp-for="Email" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-600 focus:border-blue-600 outline-none transition" placeholder="example@mail.com" />
+                    <span asp-validation-for="Email" class="text-xs text-red-500 mt-1"></span>
+                </div>
+
+                <div>
+                    <label asp-for="Password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                    <input asp-for="Password" type="password" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-600 focus:border-blue-600 outline-none transition" placeholder="At least 6 characters" />
+                    <span asp-validation-for="Password" class="text-xs text-red-500 mt-1"></span>
+                </div>
+
+                <div>
+                    <label asp-for="ConfirmPassword" class="block text-sm font-medium text-gray-700 mb-1">Confirm Password</label>
+                    <input asp-for="ConfirmPassword" type="password" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-600 focus:border-blue-600 outline-none transition" placeholder="Repeat password" />
+                    <span asp-validation-for="ConfirmPassword" class="text-xs text-red-500 mt-1"></span>
+                </div>
+
+                <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 shadow-md transition-all mt-4">
+                    Register Now
+                </button>
+            </form>
+
+            <div class="mt-6 pt-6 border-t border-gray-100 text-center text-sm text-gray-500">
+                Already have an account?
+            <a asp-action="Login" asp-controller="Account" class="text-blue-600 font-bold hover:underline">Sign in</a>
+            </div>
+        </div>
+
+        <div class="max-w-md mx-auto flex justify-between mt-8 opacity-60 grayscale hover:grayscale-0 transition duration-500">
+            <div class="text-center">
+                <i class="bi bi-shield-check text-2xl block"></i>
+                <span class="text-[10px] uppercase font-bold">Secure</span>
+            </div>
+            <div class="text-center">
+                <i class="bi bi-patch-check text-2xl block"></i>
+                <span class="text-[10px] uppercase font-bold">Verified</span>
+            </div>
+            <div class="text-center">
+                <i class="bi bi-globe text-2xl block"></i>
+                <span class="text-[10px] uppercase font-bold">Global</span>
+            </div>
+        </div>
+    </div>
+</div>

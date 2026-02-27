@@ -1,0 +1,139 @@
+﻿<main class="container mx-auto px-4 mt-4">
+
+    <nav class="flex text-gray-500 text-sm mb-4 space-x-2">
+        <span>Home</span> <i class="bi bi-chevron-right text-[10px] mt-1"></i>
+        <span>Clothings</span> <i class="bi bi-chevron-right text-[10px] mt-1"></i>
+        <span>Men's wear</span> <i class="bi bi-chevron-right text-[10px] mt-1"></i>
+        <span class="font-medium text-gray-800">Summer clothing</span>
+    </nav>
+
+    <div class="flex flex-col md:flex-row gap-6">
+
+        <aside class="w-full md:w-64 space-y-6">
+            <div class="border-t border-gray-200 pt-4">
+                <h4 class="font-bold flex justify-between items-center mb-3">Category <i class="bi bi-chevron-up"></i></h4>
+                <ul class="text-gray-600 space-y-2 text-sm">
+                    <li class="hover:text-blue-600 cursor-pointer">Mobile accessory</li>
+                    <li class="hover:text-blue-600 cursor-pointer">Electronics</li>
+                    <li class="hover:text-blue-600 cursor-pointer">Smartphones</li>
+                    <li class="hover:text-blue-600 cursor-pointer">Modern tech</li>
+                    <li class="text-blue-600 cursor-pointer">See all</li>
+                </ul>
+            </div>
+
+            <div class="border-t border-gray-200 pt-4">
+                <h4 class="font-bold flex justify-between items-center mb-3">Brands <i class="bi bi-chevron-up"></i></h4>
+                <div class="space-y-2 text-sm">
+                    <label class="flex items-center space-x-2"><input type="checkbox" checked class="rounded text-blue-600"> <span>Soft Chair</span></label>
+                    <label class="flex items-center space-x-2"><input type="checkbox" checked class="rounded text-blue-600"> <span>Watch</span></label>
+                    <label class="flex items-center space-x-2"><input type="checkbox" class="rounded text-blue-600"> <span>Camera</span></label>
+                    <label class="flex items-center space-x-2"><input type="checkbox" checked class="rounded text-blue-600"> <span>Pocco</span></label>
+                    <label class="flex items-center space-x-2"><input type="checkbox" class="rounded text-blue-600"> <span>Mobil</span></label>
+                    <p class="text-blue-600 text-xs cursor-pointer">See all</p>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200 pt-4">
+                <h4 class="font-bold flex justify-between items-center mb-3">Features <i class="bi bi-chevron-up"></i></h4>
+                <div class="space-y-2 text-sm">
+                    <label class="flex items-center space-x-2"><input type="checkbox" checked class="rounded text-blue-600"> <span>Metallic</span></label>
+                    <label class="flex items-center space-x-2"><input type="checkbox" class="rounded text-blue-600"> <span>Plastic cover</span></label>
+                    <label class="flex items-center space-x-2"><input type="checkbox" class="rounded text-blue-600"> <span>8GB Ram</span></label>
+                    <label class="flex items-center space-x-2"><input type="checkbox" class="rounded text-blue-600"> <span>Super power</span></label>
+                    <p class="text-blue-600 text-xs cursor-pointer">See all</p>
+                </div>
+            </div>
+        </aside>
+
+        <div class="flex-grow">
+            <div class="bg-white border border-gray-200 rounded-lg p-3 flex justify-between items-center mb-4">
+                <div class="text-sm">12,911 items in <span class="font-bold">Mobile accessory</span></div>
+                <div class="flex items-center space-x-4 text-sm">
+                    <label class="flex items-center space-x-2"><input type="checkbox" class="rounded"> <span>Verified only</span></label>
+                    <select class="border border-gray-300 rounded px-2 py-1"><option>Featured</option></select>
+                    <div class="flex border border-gray-300 rounded overflow-hidden">
+                        <button class="bg-gray-100 p-2 border-r"><i class="bi bi-grid-fill"></i></button>
+                        <button class="bg-white p-2 hover:bg-gray-50"><i class="bi bi-list"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+                @* <span class="px-3 py-1 bg-white border border-gray-200 rounded-md text-sm flex items-center">Samsung <i class="bi bi-x ml-2 cursor-pointer"></i></span>
+                <span class="px-3 py-1 bg-white border border-gray-200 rounded-md text-sm flex items-center">Apple <i class="bi bi-x ml-2 cursor-pointer"></i></span>
+                <span class="px-3 py-1 bg-white border border-gray-200 rounded-md text-sm flex items-center text-blue-600 cursor-pointer">Clear all filter</span> *@
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                @foreach (var product in Model)
+                {
+                    <div class="bg-white border border-gray-200 rounded-lg p-4">
+                        <img src="~/images/@product.ImageUrl"
+                             class="h-48 w-full object-contain mb-4">
+
+                        <hr class="mb-4">
+
+                        <p class="font-bold text-lg">$@product.Price</p>
+                        <p class="text-gray-600 text-sm">@product.Name</p>
+
+                        <a asp-controller="Home"
+                           asp-action="Details"
+                           asp-route-id="@product.Id"
+                           class="text-blue-600 text-sm">
+                            View details
+                        </a>
+                    </div>
+                }
+            </div>
+
+
+            <div class="flex justify-end mt-8">
+                <div class="flex border border-gray-300 rounded-lg overflow-hidden bg-white">
+
+                    <!-- Previous -->
+                    @if (ViewBag.CurrentPage > 1)
+                    {
+                        <a href="@Url.Action("Product", new { page = ViewBag.CurrentPage - 1 })"
+                           class="px-4 py-2 border-r hover:bg-gray-50">
+                            <i class="bi bi-chevron-left"></i>
+                        </a>
+                    }
+
+                    <!-- Page Numbers -->
+                    @for (int i = 1; i <= ViewBag.TotalPages; i++)
+                    {
+                        if (i == ViewBag.CurrentPage)
+                        {
+                            <span class="px-4 py-2 border-r bg-gray-100 font-bold">@i</span>
+                        }
+                        else
+                        {
+                            <a href="@Url.Action("Product", new { page = i })"
+                               class="px-4 py-2 border-r hover:bg-gray-50">
+                                @i
+                            </a>
+                        }
+                    }
+
+                    <!-- Next -->
+                    @if (ViewBag.CurrentPage < ViewBag.TotalPages)
+                    {
+                        <a href="@Url.Action("Product", new { page = ViewBag.CurrentPage + 1 })"
+                           class="px-4 py-2 hover:bg-gray-50">
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    }
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</main>
+<section class="py-12 text-center bg-gray-200 mt-20">
+    <h4 class="text-xl font-bold">Subscribe on our newsletter</h4>
+    <div class="flex justify-center max-w-md mx-auto mt-4 gap-2">
+        <input type="email" placeholder="Email" class="w-full pl-4 py-2 border rounded-lg">
+        <button class="bg-blue-600 text-white px-6 py-2 rounded-lg">Subscribe</button>
+    </div>
+</section>
